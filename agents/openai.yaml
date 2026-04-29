@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go Memory Optimization Workflow"
+  short_description: "Run a Go memory optimization workflow"
+  default_prompt: "Use $go-memory-optimization-workflow to optimize this Go hot path for memory usage and validate the impact."
